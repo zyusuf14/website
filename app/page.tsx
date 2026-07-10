@@ -5,6 +5,9 @@ export default function Home() {
     <main className="home">
       <section className="hero">
         <p className="heroTag">
+          <br />
+          <br />
+          <br />
           EVENT MANAGEMENT • EVENT WEBSITES • RSVP
         </p>
 
