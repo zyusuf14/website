@@ -1,65 +1,120 @@
-import Image from "next/image";
+import Link from "next/link";
 
 export default function Home() {
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
+    <main className="home">
+      <section className="hero">
+        <p className="heroTag">
+          EVENT MANAGEMENT • EVENT WEBSITES • RSVP
+        </p>
+
+        <h1 className="heroTitle">
+          Everything your
+          <br />
+          <span>event needs.</span>
+        </h1>
+
+        <p className="heroDescription">
+          eventstack creates elegant event websites and digital experiences
+          that simplify planning, manage guests, and leave a lasting
+          impression.
+        </p>
+
+        <div className="heroButtons">
+          <Link href="/contact" className="primaryButton">
+            Get Started
+          </Link>
+
+          <Link href="/services" className="secondaryButton">
+            Our Services
+          </Link>
+        </div>
+      </section>
+
+      <section className="about">
+        <div className="aboutLeft">
+          <p className="sectionTag">ABOUT EVENTSTACK</p>
+
+          <h2>
+            We create seamless digital experiences for unforgettable events.
+          </h2>
+        </div>
+
+        <div className="aboutRight">
+          <p>
+            From bespoke event websites and online RSVPs to guest management
+            and event-day communications, Eventstack brings everything
+            together in one beautifully designed platform.
+          </p>
+
+          <p>
+            Whether you&apos;re hosting a corporate awards evening, charity
+            event, or a wedding, we make every interaction effortless for both
+            organisers and guests.
           </p>
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+      </section>
+
+      <section className="features">
+        <div className="featureCard">
+          <h2>Event Websites</h2>
+
+          <p>
+            Beautiful, bespoke websites designed around your event and your
+            brand.
+          </p>
         </div>
-      </main>
-    </div>
+
+        <div className="featureCard">
+          <h2>Guest Management</h2>
+
+          <p>
+            Seating, RSVPs, and guest communication all managed in one place.
+          </p>
+        </div>
+
+        <div className="featureCard">
+          <h2>Seamless Experience</h2>
+
+          <p>
+            We take care of the details so you can focus on enjoying an
+            unforgettable event.
+          </p>
+        </div>
+      </section>
+
+      <section className="lookbook">
+        <p className="sectionTag">OUR LOOKBOOK</p>
+
+        <h2>
+          Discover a collection of beautifully crafted event websites.
+        </h2>
+
+        <p className="lookbookIntro">
+          Every event is unique. Explore a selection of websites we&apos;ve
+          designed to inspire your next event.
+        </p>
+
+        <div className="lookbookGrid">
+          <div className="lookbookCard">
+            <div className="preview"></div>
+
+            <h3>Aamenah &amp; M. Zaid&apos;s Wedding</h3>
+          </div>
+
+          <div className="lookbookCard">
+            <div className="preview"></div>
+
+            <h3>Annual Charity Event</h3>
+          </div>
+
+          <div className="lookbookCard">
+            <div className="preview"></div>
+
+            <h3>Jack &amp; Tasha&apos;s Civil Ceremony</h3>
+          </div>
+        </div>
+      </section>
+    </main>
   );
 }
