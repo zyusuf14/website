@@ -1,8 +1,6 @@
 import { NextResponse } from "next/server";
 import { Resend } from "resend";
 
-const resend = new Resend(process.env.RESEND_API_KEY);
-
 function escapeHtml(value: unknown): string {
   return String(value ?? "")
     .replaceAll("&", "&amp;")
@@ -14,6 +12,20 @@ function escapeHtml(value: unknown): string {
 
 export async function POST(request: Request) {
   try {
+    const apiKey = process.env.RESEND_API_KEY;
+    const contactEmail = process.env.CONTACT_EMAIL;
+
+    if (!apiKey || !contactEmail) {
+      return NextResponse.json(
+        {
+          error:
+            "The contact form is not connected to email yet. Please try again later.",
+        },
+        { status: 503 }
+      );
+    }
+
+    const resend = new Resend(apiKey);
     const body = await request.json();
 
     const {
@@ -41,7 +53,7 @@ export async function POST(request: Request) {
 
     const { data, error } = await resend.emails.send({
       from: "EventStack Enquiries <onboarding@resend.dev>",
-      to: [process.env.CONTACT_EMAIL!],
+      to: [contactEmail],
       replyTo: email,
       subject: `New EventStack enquiry — ${eventType}`,
       html: `
@@ -52,21 +64,27 @@ export async function POST(request: Request) {
           <p><strong>Email:</strong> ${escapeHtml(email)}</p>
           <p><strong>Type of event:</strong> ${escapeHtml(eventType)}</p>
           <p><strong>Names:</strong> ${escapeHtml(names || "Not provided")}</p>
-          <p><strong>Colour theme / inspiration:</strong> ${escapeHtml(
-            colourTheme || "Not provided"
-          )}</p>
-          <p><strong>Business name:</strong> ${escapeHtml(
-            businessName || "Not applicable"
-          )}</p>
+
+          <p>
+            <strong>Colour theme / inspiration:</strong>
+            ${escapeHtml(colourTheme || "Not provided")}
+          </p>
+
+          <p>
+            <strong>Business name:</strong>
+            ${escapeHtml(businessName || "Not applicable")}
+          </p>
 
           <p><strong>Selected add-ons:</strong></p>
           <ul>${addOnList}</ul>
 
           <p><strong>Additional notes:</strong></p>
-          <p>${escapeHtml(notes || "No additional notes").replaceAll(
-            "\n",
-            "<br />"
-          )}</p>
+          <p>
+            ${escapeHtml(notes || "No additional notes").replaceAll(
+              "\n",
+              "<br />"
+            )}
+          </p>
         </div>
       `,
     });
@@ -80,7 +98,10 @@ export async function POST(request: Request) {
       );
     }
 
-    return NextResponse.json({ success: true, id: data?.id });
+    return NextResponse.json({
+      success: true,
+      id: data?.id,
+    });
   } catch (error) {
     console.error("Contact route error:", error);
 
