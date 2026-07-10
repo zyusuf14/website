@@ -19,8 +19,8 @@ export default function Home() {
         </h1>
 
         <p className="heroDescription">
-          eventstack creates elegant event websites and digital experiences
-          that simplify planning, manage guests, and leave a lasting
+          Eventstack provides tailor-made event websites and digital experiences
+          that simplify planning, managing guests, and will leave a lasting
           impression.
         </p>
 
@@ -64,7 +64,7 @@ export default function Home() {
           <h2>Event Websites</h2>
 
           <p>
-            Beautiful, bespoke websites designed around your event and your
+            Beautiful, unique websites designed around your event and your
             brand.
           </p>
         </div>
@@ -81,8 +81,7 @@ export default function Home() {
           <h2>Seamless Experience</h2>
 
           <p>
-            We take care of the details so you can focus on enjoying an
-            unforgettable event.
+            We take care of the details so you can focus on enjoying your event.
           </p>
         </div>
       </section>
@@ -95,7 +94,7 @@ export default function Home() {
         </h2>
 
         <p className="lookbookIntro">
-          Every event is unique. Explore a selection of websites we&apos;ve
+          Explore a selection of websites we&apos;ve
           designed to inspire your next event.
         </p>
 

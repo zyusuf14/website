@@ -19,14 +19,14 @@ const steps = [
     number: "02",
     title: "We shape your ideas",
     description:
-      "We review your enquiry, bring your ideas together and confirm the direction, requirements and expected timeframe.",
+      "We review your enquiry, bring your ideas together and confirm your requirements.",
     icon: Sparkles,
   },
   {
     number: "03",
     title: "Your website is designed",
     description:
-      "We create a bespoke website that reflects the style, personality and atmosphere of your event.",
+      "We create a website that reflects the style, theme and look of your event.",
     icon: PencilRuler,
   },
   {
@@ -40,7 +40,7 @@ const steps = [
     number: "05",
     title: "Launch and share",
     description:
-      "Once everything is approved, your website is published and ready to share with guests through social media or a QR code.",
+      "Once everything is approved, your website is published and ready to share with guests through social media, link or a QR code.",
     icon: Rocket,
   },
 ];

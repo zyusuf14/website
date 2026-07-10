@@ -134,12 +134,19 @@ export default function ContactPage() {
           </fieldset>
 
           <div className="form-field">
-            <label htmlFor="names">Names</label>
+            <label htmlFor="business-name">
+              Names/Business name
+              <small>
+                Required for personal event or if business purposes, please include the business
+                name.
+              </small>
+            </label>
+
             <input
-              id="names"
-              name="names"
+              id="business-name"
+              name="businessName"
               type="text"
-              placeholder="For example, Jack & Tasha"
+              placeholder=""
             />
           </div>
 
@@ -172,22 +179,7 @@ export default function ContactPage() {
             />
           </div>
 
-          <div className="form-field">
-            <label htmlFor="business-name">
-              Business name
-              <small>
-                If enquiring for business purposes, please include the business
-                name.
-              </small>
-            </label>
-
-            <input
-              id="business-name"
-              name="businessName"
-              type="text"
-              placeholder="Business name, if applicable"
-            />
-          </div>
+        
 
           <div className="form-field">
             <label htmlFor="notes">Any additional notes</label>

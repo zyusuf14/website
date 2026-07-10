@@ -15,22 +15,17 @@ import {
 } from "lucide-react";
 
 const services = [
-  {
-    title: "Bespoke Website Design",
-    description:
-      "A fully customised website designed around your event’s colours, style and atmosphere.",
-    icon: Palette,
-  },
+  
   {
     title: "Venue Information",
     description:
-      "Share the venue address, useful guest information and a direct Google Maps link.",
+      "Share the venue address and a direct Google Maps link.",
     icon: MapPin,
   },
   {
     title: "Menu Page",
     description:
-      "Present starters, mains, desserts and drink details beautifully.",
+      "List starters, mains, desserts and drinks.",
     icon: UtensilsCrossed,
   },
   {
@@ -54,7 +49,7 @@ const services = [
   {
     title: "RSVP Form",
     description:
-      "Collect attendance confirmations and useful guest details digitally.",
+      "Collect attendance confirmations instantly.",
     icon: ClipboardCheck,
   },
  
@@ -68,7 +63,7 @@ const services = [
   {
     title: "Additional Pages",
     description:
-      "Need something different? Extra pages and custom features can be created around your event.",
+      "Need something different? Extra pages and custom features can be created to suit your event.",
     icon: Plus,
   },
 ];
@@ -96,9 +91,8 @@ export default function ServicesPage() {
           <h1>Choose the features that suit your event</h1>
 
           <p className="services-intro">
-            Every EventStack website is designed around your event. Choose as
-            many or as few features as you need, and we’ll bring them together
-            in one beautifully designed website.
+            Every website is designed around your event. Choose as
+            many or as few features as you need and we’ll take care of the rest.
           </p>
 
           <a href="#services-list" className="services-primary-link">
