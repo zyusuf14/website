@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 
 export default function Home() {
   return (
@@ -99,24 +100,45 @@ export default function Home() {
         </p>
 
         <div className="lookbookGrid">
-          <div className="lookbookCard">
-            <div className="preview"></div>
+  <div className="lookbookCard">
+    <div className="preview">
+      <Image
+        src="/lookbook/wedding1.jpg"
+        alt="Aamenah and M. Zaid wedding website"
+        fill
+        className="previewImage"
+      />
+    </div>
 
-            <h3>Aamenah &amp; M. Zaid&apos;s Wedding</h3>
-          </div>
+    <h3>Aamenah &amp; M. Zaid&apos;s Wedding</h3>
+  </div>
 
-          <div className="lookbookCard">
-            <div className="preview"></div>
+  <div className="lookbookCard">
+    <div className="preview">
+      <Image
+        src="/lookbook/charity.PNG"
+        alt="Annual charity event website"
+        fill
+        className="previewImage"
+      />
+    </div>
 
-            <h3>Annual Charity Event</h3>
-          </div>
+    <h3>Annual Charity Event</h3>
+  </div>
 
-          <div className="lookbookCard">
-            <div className="preview"></div>
+  <div className="lookbookCard">
+    <div className="preview">
+      <Image
+        src="/lookbook/wedding2.jpg"
+        alt="Jack and Tasha civil ceremony website"
+        fill
+        className="previewImage"
+      />
+    </div>
 
-            <h3>Jack &amp; Tasha&apos;s Civil Ceremony</h3>
-          </div>
-        </div>
+    <h3>Jack &amp; Tasha&apos;s Civil Ceremony</h3>
+  </div>
+</div>
       </section>
     </main>
   );

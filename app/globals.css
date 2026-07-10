@@ -397,34 +397,23 @@ font-size:2.2rem;
     transform:translateY(-8px);
 }
 
-.preview{
-
-    height:280px;
-
-    border-radius:18px;
-
-    border:1px solid #E5ECE8;
-
-    background:linear-gradient(
-        135deg,
-        #F8FAF9,
-        #EDF3F0
-    );
-
-    display:flex;
-
-    justify-content:center;
-
-    align-items:center;
-
-    color:#8AA99B;
-
-    font-size:1.2rem;
-
-    margin-bottom:22px;
-
+.preview {
+  position: relative;
+  width: 100%;
+  height: 260px;
+  border-radius: 18px;
+  overflow: hidden;
 }
 
+.previewImage {
+  object-fit: cover;
+  transform: scale(1.2); /* Starts zoomed in */
+  transition: transform 0.5s ease;
+}
+
+.lookbookCard:hover .previewImage {
+  transform: scale(1); /* Zooms out to normal */
+}
 .lookbookCard h3{
 
     color:#033A2D;
